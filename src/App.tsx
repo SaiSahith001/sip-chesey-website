@@ -1,6 +1,5 @@
 import React from 'react';
 import { 
-  Leaf,
   Info,
   MapPin
 } from 'lucide-react';
